@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Special+Elite&display=swap');
+
+body {
+  font-family: 'Courier Prime', monospace;
+  background: #0d0d0d;
+  color: #b0b0b0;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #0d0d0d;
+  border-bottom: 1px solid #333;
+  padding: 32px 24px 24px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: 'Special Elite', cursive;
+  color: #e8e8e8;
+  margin: 0 0 6px;
+  font-size: 36px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+header p {
+  color: #555;
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+}
+
+
+.layout {
+  display: flex;
+  align-items: flex-start;
+}
+
+
+.sidebar {
+  width: 180px;
+  flex-shrink: 0;
+  padding: 24px 16px;
+  border-right: 1px solid #1e1e1e;
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+}
+
+.sidebar h3 {
+  color: #444;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border: 1px solid #2a2a2a;
+  background: transparent;
+  color: #666;
+  cursor: pointer;
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: left;
+  transition: all 0.2s;
+}
+
+.sidebar button:hover {
+  border-color: #888;
+  color: #aaa;
+}
+
+.sidebar button.active {
+  border-color: #b30000;
+  color: #cc0000;
+  background: rgba(180, 0, 0, 0.08);
+}
+
+
+.card-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 24px;
+}
+
+.card {
+  background: #111;
+  border: 1px solid #222;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.card:hover {
+  border-color: #444;
+  background: #161616;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  filter: grayscale(40%);
+  display: block;
+}
+
+.card-no-img {
+  width: 100%;
+  height: 200px;
+  background: #0d0d0d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2a2a2a;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #1e1e1e;
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.card-body h2 {
+  font-family: 'Special Elite', cursive;
+  color: #ddd;
+  margin: 0 0 8px;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  font-size: 10px;
+  font-family: 'Courier Prime', monospace;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.Safe    { border: 1px solid #1a4a1a; color: #3a7a3a; }
+.Euclid  { border: 1px solid #4a3a00; color: #997700; }
+.Keter   { border: 1px solid #4a0000; color: #cc0000; }
+
+.card-body p {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Modal */
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 60px 16px 40px;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+.modal {
+  background: #111;
+  border: 1px solid #2a2a2a;
+  border-top: 2px solid #cc0000;
+  max-width: 700px;
+  width: 100%;
+}
+
+.modal img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(30%);
+}
+
+.modal-content {
+  padding: 28px;
+}
+
+.modal-content h2 {
+  font-family: 'Special Elite', cursive;
+  color: #e8e8e8;
+  margin: 0 0 10px;
+  font-size: 30px;
+  letter-spacing: 3px;
+}
+
+.modal-content h3 {
+  color: #cc0000;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin: 24px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #1e1e1e;
+}
+
+.modal-content p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #999;
+  margin: 0;
+}
+
+.close-btn {
+  display: block;
+  margin: 0 28px 28px;
+  padding: 10px;
+  background: transparent;
+  color: #555;
+  border: 1px solid #2a2a2a;
+  cursor: pointer;
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  width: calc(100% - 56px);
+  transition: all 0.2s;
+}
+
+.close-btn:hover {
+  border-color: #cc0000;
+  color: #cc0000;
+}
+
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: unset;
+    position: static;
+    border-right: none;
+    border-bottom: 1px solid #1e1e1e;
+    padding: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .sidebar h3 {
+    margin: 0;
+    width: 100%;
+  }
+
+  .sidebar button {
+    display: inline-block;
+    width: auto;
+    margin-bottom: 0;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+    padding: 12px;
+  }
+}
